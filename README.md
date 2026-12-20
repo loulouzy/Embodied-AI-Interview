@@ -8,11 +8,15 @@
 | --- | --- | ---: | ---: |
 | [第一节 · π0.5](https://loulouzy.github.io/Embodied-AI-Interview/#ch1) | 模型架构、输入输出、动作专家、注意力掩码、KV Cache | 13 | 14 |
 | [第二节 · RUA](https://loulouzy.github.io/Embodied-AI-Interview/#ch2) | 工具调用、反馈与恢复、SFT 与 GRPO、双臂标定、规划与判停 | 17 | 18 |
-| [第三节 · π1 与状态机](https://loulouzy.github.io/Embodied-AI-Interview/#ch3) | π1 的记忆与分层推理、因果状态机、π0.5 阶段提示词、示教回放评估 | 10 | 11 |
+| [第三节 · π1 长程任务](https://loulouzy.github.io/Embodied-AI-Interview/#ch3) | 上篇讲 π1 的预训练、记忆、推理和评测，下篇讲双臂倒水中的因果状态机与阶段提示词 | 10 | 11 |
+
+## 第三节怎么读
+
+[上篇 · π1 论文解读](https://loulouzy.github.io/Embodied-AI-Interview/#ch3)用整理工具台的例子，讲动作原生预训练、视频联合训练、视觉与文字记忆、分层推理，以及[如何理解 6 分 53 秒](https://loulouzy.github.io/Embodied-AI-Interview/#ch3-horizon)。
+
+[下篇 · 我们的 Bimanual-Pi](https://loulouzy.github.io/Embodied-AI-Interview/#ch3-case)用双臂倒苏打水说明如何切换[阶段提示词](https://loulouzy.github.io/Embodied-AI-Interview/#ch3-prompts)。打开[状态机回放](https://loulouzy.github.io/Embodied-AI-Interview/#ch3-grasp)，试试“右手中途松开”，观察什么时候才能进入倾倒阶段。逐拍练习展示的是项目 StageTracker 处理模拟输入的结果。
 
 ## 怎么复习
-
-瓶子都是竖直的，怎么区分刚举起和刚倒完？[查看三个阶段的提示词](https://loulouzy.github.io/Embodied-AI-Interview/#ch3-q4)，再[逐拍回放状态机](https://loulouzy.github.io/Embodied-AI-Interview/#ch3-q6)。切到“右手中途松开”，观察什么时候才能进入倾倒阶段。回放用教学输入运行 Bimanual-Pi 的 StageTracker，仓库报告的示教一致率与真机任务成功率分开讲解。
 
 - 打开「闭卷练习」，先口述思路，再逐题查看答案。点击「标为掌握」记录本节进度。
 - 按 `/` 或点击放大镜，搜索「KV Cache」对照两节的前缀缓存机制。
