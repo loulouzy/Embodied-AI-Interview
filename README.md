@@ -9,7 +9,7 @@
 | [第一节 · π0.5](https://loulouzy.github.io/Embodied-AI-Interview/#ch1) | 模型架构、输入输出、动作专家、注意力掩码、KV Cache | 13 | 14 |
 | [第二节 · RUA](https://loulouzy.github.io/Embodied-AI-Interview/#ch2) | 工具调用、反馈与恢复、SFT 与 GRPO、双臂标定、规划与判停 | 17 | 18 |
 | [第三节 · π1 长程任务](https://loulouzy.github.io/Embodied-AI-Interview/#ch3) | 上篇讲 π1 的视觉定位、优势条件、记忆与推理，下篇在同一个工具台任务中练习阶段划分、提示词切换与失败恢复 | 14 | 15 |
-| [第四节 · Ora](https://loulouzy.github.io/Embodied-AI-Interview/#ch4) | 从拼字任务理解实时控制与长时记忆，用 FSQ 算例和绕障题分析平均解 | 17 | 18 |
+| [第四节 · Ora](https://loulouzy.github.io/Embodied-AI-Interview/#ch4) | 动作编码与两级记忆、112 轮真机拼字回放、离散选码与量化误差 | 17 | 18 |
 
 ## 第三节怎么读
 
@@ -21,7 +21,9 @@
 
 [Ora 模型精读](https://loulouzy.github.io/Embodied-AI-Interview/#ch4)从拼出 AGI 讲起。先[逐位拆开动作码 65](https://loulouzy.github.io/Embodied-AI-Interview/#ch4-q5)，再[切换六组输入](https://loulouzy.github.io/Embodied-AI-Interview/#ch4-q6)，观察五个码、左臂轨迹和 100 项重建值。练习采用人工输入和 [Ora-BF16 动作权重](https://huggingface.co/Amazon-FAR/Ora-BF16/tree/main)的预计算结果，浏览器无需加载模型。
 
-[六道面试追问](https://loulouzy.github.io/Embodied-AI-Interview/#ch4-interview)给拼字任务加一块假设的障碍。拖动左绕示范的比例，比较单点回归和自回归的输出，再设计实验区分量化损失、单侧偏好和中间轨迹。原理和实验背景见 [Ora 官方主页](https://ora-omni.github.io/)和[推理源码](https://github.com/amazon-far/Ora)。
+[真机案例 · Spell AGI](https://loulouzy.github.io/Embodied-AI-Interview/#ch4-spell)跟着一次真机部署看 Ora 如何定位积木、伸出左手、摆放 A 与 G，再换右手拿 I。[拖动 112 轮时间轴](https://loulouzy.github.io/Embodied-AI-Interview/#ch4-timeline)，可以逐轮查看动作码、耗时和规划摘要。图示依据 [Spell AGI 原始记录](https://ora-omni.github.io/demos/spell-agi-2/episode.json)绘制，首个动作块的目标位移由公开权重解码复算。
+
+[两道面试追问](https://loulouzy.github.io/Embodied-AI-Interview/#ch4-interview)用两种假设的抓法讲解自回归选码，再用 18 和 19 毫米的目标对照展示量化误差。原理和实验背景见 [Ora 官方主页](https://ora-omni.github.io/)和[推理源码](https://github.com/amazon-far/Ora)。
 
 ## 怎么复习
 
