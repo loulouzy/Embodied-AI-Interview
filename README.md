@@ -2,19 +2,26 @@
 
 [在线复习手册](https://loulouzy.github.io/Embodied-AI-Interview/) · [双臂机器人开源项目 Bimanual-Pi](https://github.com/loulouzy/Bimanual-Pi)
 
-结合双臂倒水与工具台整理两个场景，复习模型如何生成动作、调用工具和判断任务进度。每节都有面试题、追问、交互练习和可保存的图卡。
+跟着双臂倒水、整理工具台和积木拼字三个场景，复习模型如何生成动作、调用工具和判断任务进度。四节共 61 个知识点、65 张图卡，支持交互练习和闭卷自测。
 
 | 章节 | 内容 | 面试题 | 图卡 |
 | --- | --- | ---: | ---: |
 | [第一节 · π0.5](https://loulouzy.github.io/Embodied-AI-Interview/#ch1) | 模型架构、输入输出、动作专家、注意力掩码、KV Cache | 13 | 14 |
 | [第二节 · RUA](https://loulouzy.github.io/Embodied-AI-Interview/#ch2) | 工具调用、反馈与恢复、SFT 与 GRPO、双臂标定、规划与判停 | 17 | 18 |
 | [第三节 · π1 长程任务](https://loulouzy.github.io/Embodied-AI-Interview/#ch3) | 上篇讲 π1 的视觉定位、优势条件、记忆与推理，下篇在同一个工具台任务中练习阶段划分、提示词切换与失败恢复 | 14 | 15 |
+| [第四节 · Ora](https://loulouzy.github.io/Embodied-AI-Interview/#ch4) | 从拼字任务理解实时控制与长时记忆，用 FSQ 算例和绕障题分析平均解 | 17 | 18 |
 
 ## 第三节怎么读
 
 [上篇 · π1 论文解读](https://loulouzy.github.io/Embodied-AI-Interview/#ch3)用整理工具台的例子，讲动作原生预训练、[视觉定位](https://loulouzy.github.io/Embodied-AI-Interview/#ch3-vision)、视频联合训练、[优势条件](https://loulouzy.github.io/Embodied-AI-Interview/#ch3-advantage)、视觉与文字记忆、分层推理，以及[如何理解 6 分 53 秒](https://loulouzy.github.io/Embodied-AI-Interview/#ch3-horizon)。
 
 [下篇 · 继续整理工具台](https://loulouzy.github.io/Embodied-AI-Interview/#ch3-case)把 Bimanual-Pi 的方法用在同一项任务上。先判断[阶段该拆多细](https://loulouzy.github.io/Embodied-AI-Interview/#ch3-granularity)，再试试[逐帧判断螺丝刀是否入盘](https://loulouzy.github.io/Embodied-AI-Interview/#ch3-grasp)，决定[何时切换到收小锯的提示词](https://loulouzy.github.io/Embodied-AI-Interview/#ch3-instructions)。切换后再看[迟到的动作预测如何处理](https://loulouzy.github.io/Embodied-AI-Interview/#ch3-freshness)。下篇为方法迁移例题，采用模拟输入，未进行该场景的真机验证。
+
+## 第四节怎么读
+
+[Ora 模型精读](https://loulouzy.github.io/Embodied-AI-Interview/#ch4)从拼出 AGI 讲起。先[逐位拆开动作码 65](https://loulouzy.github.io/Embodied-AI-Interview/#ch4-q5)，再[切换六组输入](https://loulouzy.github.io/Embodied-AI-Interview/#ch4-q6)，观察五个码、左臂轨迹和 100 项重建值。练习采用人工输入和 [Ora-BF16 动作权重](https://huggingface.co/Amazon-FAR/Ora-BF16/tree/main)的预计算结果，浏览器无需加载模型。
+
+[六道面试追问](https://loulouzy.github.io/Embodied-AI-Interview/#ch4-interview)给拼字任务加一块假设的障碍。拖动左绕示范的比例，比较单点回归和自回归的输出，再设计实验区分量化损失、单侧偏好和中间轨迹。原理和实验背景见 [Ora 官方主页](https://ora-omni.github.io/)和[推理源码](https://github.com/amazon-far/Ora)。
 
 ## 怎么复习
 
