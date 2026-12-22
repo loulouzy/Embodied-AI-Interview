@@ -2,7 +2,7 @@
 
 [在线复习手册](https://loulouzy.github.io/Embodied-AI-Interview/) · [双臂机器人开源项目 Bimanual-Pi](https://github.com/loulouzy/Bimanual-Pi)
 
-跟着双臂倒水、整理工具台和积木拼字三个场景，复习模型如何生成动作、调用工具和判断任务进度。四节共 61 个知识点、65 张图卡，支持交互练习和闭卷自测。
+跟着双臂倒水、整理工具台、积木拼字和端红碗的例子，复习动作生成、工具调用、长程任务和仿真强化学习。五节共 78 个知识点、83 张图卡，支持交互练习和闭卷自测。
 
 | 章节 | 内容 | 面试题 | 图卡 |
 | --- | --- | ---: | ---: |
@@ -10,6 +10,7 @@
 | [第二节 · RUA](https://loulouzy.github.io/Embodied-AI-Interview/#ch2) | 工具调用、反馈与恢复、SFT 与 GRPO、双臂标定、规划与判停 | 17 | 18 |
 | [第三节 · π1 长程任务](https://loulouzy.github.io/Embodied-AI-Interview/#ch3) | 上篇讲 π1 的视觉定位、优势条件、记忆与推理，下篇在同一个工具台任务中练习阶段划分、提示词切换与失败恢复 | 14 | 15 |
 | [第四节 · Ora](https://loulouzy.github.io/Embodied-AI-Interview/#ch4) | 动作编码与两级记忆、112 轮真机拼字回放、离散选码与量化误差 | 17 | 18 |
+| [第五节 · PEAR](https://loulouzy.github.io/Embodied-AI-Interview/#ch5) | 红碗抓取、相对动作、GRPO、三阶段训练、30 次真机记录与推理开销 | 17 | 18 |
 
 ## 第三节怎么读
 
@@ -24,6 +25,12 @@
 [真机案例 · Spell AGI](https://loulouzy.github.io/Embodied-AI-Interview/#ch4-spell)跟着一次真机部署看 Ora 如何定位积木、伸出左手、摆放 A 与 G，再换右手拿 I。[拖动 112 轮时间轴](https://loulouzy.github.io/Embodied-AI-Interview/#ch4-timeline)，可以逐轮查看动作码、耗时和规划摘要。图示依据 [Spell AGI 原始记录](https://ora-omni.github.io/demos/spell-agi-2/episode.json)绘制，首个动作块的目标位移由公开权重解码复算。
 
 [两道面试追问](https://loulouzy.github.io/Embodied-AI-Interview/#ch4-interview)用两种假设的抓法讲解自回归选码，再用 18 和 19 毫米的目标对照展示量化误差。原理和实验背景见 [Ora 官方主页](https://ora-omni.github.io/)和[推理源码](https://github.com/amazon-far/Ora)。
+
+## 第五节怎么读
+
+[PEAR 模型精读](https://loulouzy.github.io/Embodied-AI-Interview/#ch5)用一个教学例题串起观察、推理和执行。先[调一调夹爪高度](https://loulouzy.github.io/Embodied-AI-Interview/#ch5-q4)，再试试[第一次就抓稳和第一次抓空](https://loulouzy.github.io/Embodied-AI-Interview/#ch5-q7)会怎样影响下一步。把[同一组 8 局的成功次数](https://loulouzy.github.io/Embodied-AI-Interview/#ch5-q9)从 0 拖到 8，观察哪些组能提供训练信号。
+
+[真机记录](https://loulouzy.github.io/Embodied-AI-Interview/#ch5-q15)按物体与积木摆法列出了最终模型的 30 次结果，可对照 [PEAR 论文表 7](https://arxiv.org/pdf/2611.18562v2#page=19) 查阅。最后练习[估算每轮的推理耗时](https://loulouzy.github.io/Embodied-AI-Interview/#ch5-q16)，再用一句话[区分 PEAR、Fast-RUA 和 Ora](https://loulouzy.github.io/Embodied-AI-Interview/#ch5-q17)。
 
 ## 怎么复习
 
