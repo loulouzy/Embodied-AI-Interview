@@ -2,7 +2,7 @@
 
 [在线复习手册](https://loulouzy.github.io/Embodied-AI-Interview/) · [双臂机器人开源项目 Bimanual-Pi](https://github.com/loulouzy/Bimanual-Pi)
 
-跟着双臂倒水、整理工具台、积木拼字和端红碗的例子，复习动作生成、工具调用、长程任务和仿真强化学习。五节共 78 个知识点、83 张图卡，支持交互练习和闭卷自测。
+跟着双臂倒水、整理工具台、积木拼字、端红碗和开炉放锅的例子，复习动作生成、工具调用、长程任务、仿真强化学习和编程智能体。六节共 95 个知识点、101 张图卡，支持交互练习和闭卷自测。
 
 | 章节 | 内容 | 面试题 | 图卡 |
 | --- | --- | ---: | ---: |
@@ -11,6 +11,7 @@
 | [第三节 · π1 长程任务](https://loulouzy.github.io/Embodied-AI-Interview/#ch3) | 上篇讲 π1 的视觉定位、优势条件、记忆与推理，下篇在同一个工具台任务中练习阶段划分、提示词切换与失败恢复 | 14 | 15 |
 | [第四节 · Ora](https://loulouzy.github.io/Embodied-AI-Interview/#ch4) | 动作编码与两级记忆、112 轮真机拼字回放、离散选码与量化误差 | 17 | 18 |
 | [第五节 · PEAR](https://loulouzy.github.io/Embodied-AI-Interview/#ch5) | 红碗抓取、相对动作、GRPO、三阶段训练、30 次真机记录与推理开销 | 17 | 18 |
+| [第六节 · OpenRUA](https://loulouzy.github.io/Embodied-AI-Interview/#ch6) | 整体架构、ROS 2、坐标换算、29 条仿真操作、反馈控制与评测 | 17 | 18 |
 
 ## 第三节怎么读
 
@@ -31,6 +32,12 @@
 [PEAR 模型精读](https://loulouzy.github.io/Embodied-AI-Interview/#ch5)用一个教学例题串起观察、推理和执行。先[调一调夹爪高度](https://loulouzy.github.io/Embodied-AI-Interview/#ch5-q4)，再试试[第一次就抓稳和第一次抓空](https://loulouzy.github.io/Embodied-AI-Interview/#ch5-q7)会怎样影响下一步。把[同一组 8 局的成功次数](https://loulouzy.github.io/Embodied-AI-Interview/#ch5-q9)从 0 拖到 8，观察哪些组能提供训练信号。
 
 [真机记录](https://loulouzy.github.io/Embodied-AI-Interview/#ch5-q15)按物体与积木摆法列出了最终模型的 30 次结果，可对照 [PEAR 论文表 7](https://arxiv.org/pdf/2611.18562v2#page=19) 查阅。最后练习[估算每轮的推理耗时](https://loulouzy.github.io/Embodied-AI-Interview/#ch5-q16)，再用一句话[区分 PEAR、Fast-RUA 和 Ora](https://loulouzy.github.io/Embodied-AI-Interview/#ch5-q17)。
+
+## 第六节怎么读
+
+[OpenRUA 精读](https://loulouzy.github.io/Embodied-AI-Interview/#ch6)先用[整体架构图](https://loulouzy.github.io/Embodied-AI-Interview/#ch6-q2)说明编程智能体、工作目录、ROS 2 和机器人如何交互。跟着“打开炉子，把平底锅放上去”的仿真任务，[调整深度看坐标变化](https://loulouzy.github.io/Embodied-AI-Interview/#ch6-q6)，再[逐条查看 29 条操作](https://loulouzy.github.io/Embodied-AI-Interview/#ch6-q11)。图示依据[论文图 1、图 2](https://arxiv.org/pdf/2610.02459v1#page=2)与[公开命令记录](https://github.com/terminalworld/OpenRUA/blob/main/docs/media/libero10-stove-pan-commands.sh)整理。
+
+用开抽屉的例子对比[程序何时停止](https://loulouzy.github.io/Embodied-AI-Interview/#ch6-q12)与[评测何时给分](https://loulouzy.github.io/Embodied-AI-Interview/#ch6-q13)。最后练习解释[不同基准的比较条件](https://loulouzy.github.io/Embodied-AI-Interview/#ch6-q16)，以及 [OpenRUA 和 PEAR 的区别](https://loulouzy.github.io/Embodied-AI-Interview/#ch6-q17)。
 
 ## 怎么复习
 
