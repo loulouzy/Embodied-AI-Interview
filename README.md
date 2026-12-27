@@ -2,7 +2,7 @@
 
 [在线复习手册](https://loulouzy.github.io/Embodied-AI-Interview/) · [双臂机器人开源项目 Bimanual-Pi](https://github.com/loulouzy/Bimanual-Pi)
 
-跟着双臂倒水、整理工具台、积木拼字、端红碗和开炉放锅的例子，复习动作生成、工具调用、长程任务、仿真强化学习和编程智能体。六节共 95 个知识点、101 张图卡，支持交互练习和闭卷自测。
+跟着双臂倒水、整理工具台、积木拼字、端红碗和开炉放锅的例子，复习动作生成、工具调用、长程任务、仿真强化学习和编程智能体。七节共 112 个知识点、119 张图卡，支持交互练习和闭卷自测。
 
 | 章节 | 内容 | 面试题 | 图卡 |
 | --- | --- | ---: | ---: |
@@ -12,6 +12,7 @@
 | [第四节 · Ora](https://loulouzy.github.io/Embodied-AI-Interview/#ch4) | 整体架构、两级记忆与延迟补偿、112 轮真机回放、实验与量化误差 | 17 | 18 |
 | [第五节 · PEAR](https://loulouzy.github.io/Embodied-AI-Interview/#ch5) | 红碗抓取、相对动作、GRPO、三阶段训练、30 次真机记录与推理开销 | 17 | 18 |
 | [第六节 · OpenRUA](https://loulouzy.github.io/Embodied-AI-Interview/#ch6) | 动机、工作区、提示词、数据与信息流、29 条仿真操作、实验与局限 | 17 | 18 |
+| [第七节 · Ora 输入输出](https://loulouzy.github.io/Embodied-AI-Interview/#ch7) | 三路图像、状态分箱、文本计划、动作解码、104 组动作与关节目标 | 17 | 18 |
 
 ## 第三节怎么读
 
@@ -42,6 +43,12 @@
 [厨房仿真](https://loulouzy.github.io/Embodied-AI-Interview/#ch6-q3)分四步。先查机器，再[量坐标](https://loulouzy.github.io/Embodied-AI-Interview/#ch6-q6)、[拧开关](https://loulouzy.github.io/Embodied-AI-Interview/#ch6-q9)、[搬锅并验证](https://loulouzy.github.io/Embodied-AI-Interview/#ch6-q11)。可对照[官方命令记录](https://github.com/terminalworld/OpenRUA/blob/main/docs/media/libero10-stove-pan-commands.sh)逐项查看 29 条操作。接着用[开抽屉](https://loulouzy.github.io/Embodied-AI-Interview/#ch6-q12)理解程序内部的反馈。
 
 最后看[仿真成绩](https://loulouzy.github.io/Embodied-AI-Interview/#ch6-q14)、[基准比较条件](https://loulouzy.github.io/Embodied-AI-Interview/#ch6-q16)、[失败分析](https://loulouzy.github.io/Embodied-AI-Interview/#ch6-q13)和[时间与代价](https://loulouzy.github.io/Embodied-AI-Interview/#ch6-q15)，再练习[区分 OpenRUA 和 PEAR](https://loulouzy.github.io/Embodied-AI-Interview/#ch6-q17)。架构图依据[论文图 1 和图 2](https://arxiv.org/pdf/2610.02459v1#page=2)重绘。
+
+## 第七节怎么读
+
+[逐行看懂一次伸手](https://loulouzy.github.io/Embodied-AI-Interview/#ch7)跟着左手去拿红色 A。先读[首轮输入](https://loulouzy.github.io/Embodied-AI-Interview/#ch7-q2)，再[拆开动作码 25](https://loulouzy.github.io/Embodied-AI-Interview/#ch7-q10)，最后[切换 104 组动作](https://loulouzy.github.io/Embodied-AI-Interview/#ch7-q13)，对照每步双手的末端与关节目标。
+
+动作编号、关节目标和耗时来自 [Spell AGI 公开日志](https://ora-omni.github.io/demos/spell-agi-2/episode.json)。末端目标用 [Ora 的解码实现](https://github.com/amazon-far/Ora/tree/271f4018608ea1419305c42513d46b7802dfeba5/ora/models/tokenizers)和 [Ora-BF16 动作权重](https://huggingface.co/Amazon-FAR/Ora-BF16)离线复算。分箱和分词练习使用示例输入。
 
 ## 怎么复习
 
