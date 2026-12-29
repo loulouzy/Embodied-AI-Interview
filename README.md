@@ -2,7 +2,7 @@
 
 [在线复习手册](https://loulouzy.github.io/Embodied-AI-Interview/) · [双臂机器人开源项目 Bimanual-Pi](https://github.com/loulouzy/Bimanual-Pi)
 
-跟着双臂倒水、整理工具台、积木拼字、端红碗和开炉放锅的例子，复习动作生成、工具调用、长程任务、仿真强化学习和编程智能体。七节共 112 个知识点、119 张图卡，支持交互练习和闭卷自测。
+跟着双臂倒水、整理工具台、积木拼字、端红碗、开炉放锅和中途换饮料的例子，复习动作生成、工具调用、长程任务、仿真强化学习和编程智能体。八节共 129 个知识点、137 张图卡，支持交互练习和闭卷自测。
 
 | 章节 | 内容 | 面试题 | 图卡 |
 | --- | --- | ---: | ---: |
@@ -13,6 +13,7 @@
 | [第五节 · PEAR](https://loulouzy.github.io/Embodied-AI-Interview/#ch5) | 红碗抓取、相对动作、GRPO、三阶段训练、30 次真机记录与推理开销 | 17 | 18 |
 | [第六节 · OpenRUA](https://loulouzy.github.io/Embodied-AI-Interview/#ch6) | 动机、工作区、提示词、数据与信息流、29 条仿真操作、实验与局限 | 17 | 18 |
 | [第七节 · Ora 输入输出](https://loulouzy.github.io/Embodied-AI-Interview/#ch7) | 三路图像、状态分箱、文本计划、动作解码、104 组动作与关节目标 | 17 | 18 |
+| [第八节 · XR-RUA](https://loulouzy.github.io/Embodied-AI-Interview/#ch8) | 雪碧换可乐、工具调用、双臂并行、后台起草与改口后的重新规划 | 17 | 18 |
 
 ## 第三节怎么读
 
@@ -49,6 +50,12 @@
 [逐行看懂一次伸手](https://loulouzy.github.io/Embodied-AI-Interview/#ch7)跟着左手去拿红色 A。先读[首轮输入](https://loulouzy.github.io/Embodied-AI-Interview/#ch7-q2)，再[拆开动作码 25](https://loulouzy.github.io/Embodied-AI-Interview/#ch7-q10)，最后[切换 104 组动作](https://loulouzy.github.io/Embodied-AI-Interview/#ch7-q13)，对照每步双手的末端与关节目标。
 
 动作编号、关节目标和耗时来自 [Spell AGI 公开日志](https://ora-omni.github.io/demos/spell-agi-2/episode.json)。末端目标用 [Ora 的解码实现](https://github.com/amazon-far/Ora/tree/271f4018608ea1419305c42513d46b7802dfeba5/ora/models/tokenizers)和 [Ora-BF16 动作权重](https://huggingface.co/Amazon-FAR/Ora-BF16)离线复算。分箱和分词练习使用示例输入。
+
+## 第八节怎么读
+
+[逐行看懂 XR-RUA](https://loulouzy.github.io/Embodied-AI-Interview/#ch8)从 [VGDXHan/XR-RUA 的真机换饮料演示](https://github.com/VGDXHan/XR-RUA/tree/5283d9e1e1a7d8feb0b5f67fd26a0fddf7d8e995#demos)开始。试试[只收到半行时能提交什么](https://loulouzy.github.io/Embodied-AI-Interview/#ch8-q5)，对照[两次独立运行的时间戳](https://loulouzy.github.io/Embodied-AI-Interview/#ch8-q6)，再[挪动旁边的水瓶](https://loulouzy.github.io/Embodied-AI-Interview/#ch8-q10)，看看会不会触发草稿复核。最后看[两张连续架构图](https://loulouzy.github.io/Embodied-AI-Interview/#ch8-q16)。
+
+本节对照仓库版本 5283d9e。情境图为教学示意，时序数据取自项目作者公布的 A1、B1 记录。交互演示使用离线解析和复算结果，不接入机器人。
 
 ## 怎么复习
 
