@@ -55,7 +55,7 @@
 
 [逐行看懂 XR-RUA](https://loulouzy.github.io/Embodied-AI-Interview/#ch8)用 [VGDXHan/XR-RUA 的换饮料演示](https://github.com/VGDXHan/XR-RUA/tree/5283d9e1e1a7d8feb0b5f67fd26a0fddf7d8e995#demos)讲解从输入到运动的过程。先看[全双工架构图](https://loulouzy.github.io/Embodied-AI-Interview/#ch8-q2)，再追踪[右手抓杯的工具调用](https://loulouzy.github.io/Embodied-AI-Interview/#ch8-q5)，看看[每一拍发送了什么](https://loulouzy.github.io/Embodied-AI-Interview/#ch8-q7)。
 
-中途改口要可乐时，试着[切换插话时刻](https://loulouzy.github.io/Embodied-AI-Interview/#ch8-q10)，再解释[为什么右手还握着杯子](https://loulouzy.github.io/Embodied-AI-Interview/#ch8-q11)。最后用[两张图](https://loulouzy.github.io/Embodied-AI-Interview/#ch8-q16)回顾换单。
+中途改口要可乐时，试着[切换插话时刻](https://loulouzy.github.io/Embodied-AI-Interview/#ch8-q10)，再解释[为什么右手还握着杯子](https://loulouzy.github.io/Embodied-AI-Interview/#ch8-q11)。接着看[四项目对比](https://loulouzy.github.io/Embodied-AI-Interview/#ch8-compare)，了解 XR-RUA 如何在运动中持续观测、提前起草下一步。最后用[两张图](https://loulouzy.github.io/Embodied-AI-Interview/#ch8-q16)回顾换单。
 
 内容对照版本 5283d9e。示意图和命令用于教学。插话练习基于部分源码的离线测试，硬件与外部依赖由测试替身模拟，未复现演示的逐拍控制日志。
 
