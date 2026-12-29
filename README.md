@@ -13,7 +13,7 @@
 | [第五节 · PEAR](https://loulouzy.github.io/Embodied-AI-Interview/#ch5) | 红碗抓取、相对动作、GRPO、三阶段训练、30 次真机记录与推理开销 | 17 | 18 |
 | [第六节 · OpenRUA](https://loulouzy.github.io/Embodied-AI-Interview/#ch6) | 动机、工作区、提示词、数据与信息流、29 条仿真操作、实验与局限 | 17 | 18 |
 | [第七节 · Ora 输入输出](https://loulouzy.github.io/Embodied-AI-Interview/#ch7) | 三路图像、状态分箱、文本计划、动作解码、104 组动作与关节目标 | 17 | 18 |
-| [第八节 · XR-RUA](https://loulouzy.github.io/Embodied-AI-Interview/#ch8) | 雪碧换可乐、工具调用、双臂并行、后台起草与改口后的重新规划 | 17 | 18 |
+| [第八节 · XR-RUA](https://loulouzy.github.io/Embodied-AI-Interview/#ch8) | 从点单到关节指令、中断双臂动作、继续持杯与换罐 | 17 | 18 |
 
 ## 第三节怎么读
 
@@ -53,9 +53,11 @@
 
 ## 第八节怎么读
 
-[逐行看懂 XR-RUA](https://loulouzy.github.io/Embodied-AI-Interview/#ch8)从 [VGDXHan/XR-RUA 的真机换饮料演示](https://github.com/VGDXHan/XR-RUA/tree/5283d9e1e1a7d8feb0b5f67fd26a0fddf7d8e995#demos)开始。试试[只收到半行时能提交什么](https://loulouzy.github.io/Embodied-AI-Interview/#ch8-q5)，对照[两次独立运行的时间戳](https://loulouzy.github.io/Embodied-AI-Interview/#ch8-q6)，再[挪动旁边的水瓶](https://loulouzy.github.io/Embodied-AI-Interview/#ch8-q10)，看看会不会触发草稿复核。最后看[两张连续架构图](https://loulouzy.github.io/Embodied-AI-Interview/#ch8-q16)。
+[逐行看懂 XR-RUA](https://loulouzy.github.io/Embodied-AI-Interview/#ch8)用 [VGDXHan/XR-RUA 的换饮料演示](https://github.com/VGDXHan/XR-RUA/tree/5283d9e1e1a7d8feb0b5f67fd26a0fddf7d8e995#demos)讲解从输入到运动的过程。先看[全双工架构图](https://loulouzy.github.io/Embodied-AI-Interview/#ch8-q2)，再追踪[右手抓杯的工具调用](https://loulouzy.github.io/Embodied-AI-Interview/#ch8-q5)，看看[每一拍发送了什么](https://loulouzy.github.io/Embodied-AI-Interview/#ch8-q7)。
 
-本节对照仓库版本 5283d9e。情境图为教学示意，时序数据取自项目作者公布的 A1、B1 记录。交互演示使用离线解析和复算结果，不接入机器人。
+中途改口要可乐时，试着[切换插话时刻](https://loulouzy.github.io/Embodied-AI-Interview/#ch8-q10)，再解释[为什么右手还握着杯子](https://loulouzy.github.io/Embodied-AI-Interview/#ch8-q11)。最后用[两张图](https://loulouzy.github.io/Embodied-AI-Interview/#ch8-q16)回顾换单。
+
+内容对照版本 5283d9e。示意图和命令用于教学。插话练习基于部分源码的离线测试，硬件与外部依赖由测试替身模拟，未复现演示的逐拍控制日志。
 
 ## 怎么复习
 
